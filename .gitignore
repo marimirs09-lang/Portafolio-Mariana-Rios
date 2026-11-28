@@ -1,0 +1,15 @@
+# Dependencies & Build
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Raw unedited source media (do not push to GitHub)
+material-mariana-raw/
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+.env
+.env.*

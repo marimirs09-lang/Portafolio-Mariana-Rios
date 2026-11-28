@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" fill="none">
+  <defs>
+    <linearGradient id="warmWash_9" x1="0" y1="0" x2="720" y2="1280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="55%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#F1E9DF" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="blushGlow_9" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2DFE1" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#F2DFE1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="720" height="1280" fill="url(#warmWash_9)"/>
+  <circle cx="230" cy="358" r="331" fill="url(#blushGlow_9)"/>
+
+  <path d="M0 230 L720 537 L720 665 L0 358 Z" fill="#DCCDBB" fill-opacity="0.16"/>
+  <path d="M0 435 L720 742 L720 844 L0 537 Z" fill="#DCCDBB" fill-opacity="0.12"/>
+
+  <rect x="28" y="28" width="664" height="1224" stroke="#DCCDBB" stroke-width="1"/>
+  <path d="M 130 1010 L 130 447 A 230 230 0 0 1 590 447 L 590 1010 Z" fill="#FAF9F6" fill-opacity="0.52" stroke="#DCCDBB" stroke-width="1.2"/>
+
+  <circle cx="360" cy="563" r="79" stroke="#574D48" stroke-opacity="0.28" stroke-width="1"/>
+  <line x1="360" y1="384" x2="360" y2="793" stroke="#574D48" stroke-opacity="0.22" stroke-width="1"/>
+  <path d="M 360 627 Q 424 537 439 448" stroke="#574D48" stroke-opacity="0.28" stroke-width="1" fill="none"/>
+  <path d="M 360 678 Q 295 588 280 499" stroke="#574D48" stroke-opacity="0.28" stroke-width="1" fill="none"/>
+
+  <text x="360" y="883" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" letter-spacing="3.5" fill="#7B6F69">PRODUCT EXPERIENCES</text>
+  <text x="360" y="947" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="24" fill="#574D48">Unboxing Sensorial</text>
+  <text x="360" y="1232" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" letter-spacing="1.6" fill="#7B6F69" opacity="0.85">ESPACIO RESERVADO · public/videos/products/</text>
+</svg>
